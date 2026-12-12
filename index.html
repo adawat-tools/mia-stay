@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mia Studio — Lodging prototype v0.2 launch-prep (demonstration, sample data)</title>
+<meta name="description" content="Static demonstration of a lodging platform interface, build v0.2 launch-prep. Synthetic data only. Nothing is booked, no payment is taken.">
+<meta name="mia-build" content="0.2.0-launchprep">
+<meta name="mia-data" content="synthetic">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/version.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="demo-strip" role="note">
+  <span class="dot" aria-hidden="true"></span>
+  <p><strong>Demonstration build <span class="ver-badge">v0.2 launch-prep</span></strong> Every listing, host and price here is invented sample data. Nothing can be booked, no payment is taken, and nothing you type leaves this page.</p>
+</div>
+
+<header class="site-head">
+  <a class="wordmark" href="#/">Mia<span>Studio</span></a>
+  <p class="head-note">Lodging prototype <span class="ver-badge">v0.2 launch-prep</span> <span aria-hidden="true">·</span> internal review copy <span aria-hidden="true">·</span> not a live product</p>
+  <nav class="head-nav" aria-label="Main">
+    <a href="#/">Browse</a>
+    <a href="#/about">About this demo</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="site-foot">
+  <div>
+    <p class="foot-strong">Mia Studio lodging prototype</p>
+    <p>Offline demonstration. Fictional listings, fictional hosts, fictional places, invented prices.</p>
+  </div>
+  <div>
+    <p>No booking is created. No payment is taken. No personal data is collected, stored or sent.</p>
+    <p class="foot-dim">Build v0.2 launch-prep, 12 December 2026. Listings render from <code>data/listings.data.js</code> (schema listings-1, synthetic data). Internal review artefact, not a product offer.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/listings.data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
