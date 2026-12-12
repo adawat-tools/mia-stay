@@ -1,0 +1,10 @@
+Mia Studio lodging prototype
+Build:    v0.2-launchprep
+Date:     12 December 2026
+Data:     synthetic (no real unit, host, price or photo)
+Schema:   listings-1
+Previous: v0.1 MVP, 12 December 2026 (single-file and four-file versions)
+
+Static build. No server, no build step, no external requests, no storage.
+Upload the contents of this folder as-is. Entry point: index.html
+The only file that changes when listings change: data/listings.data.js
