@@ -1,90 +1,61 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mia Studio — Furnished apartments for short stays in Egypt</title>
-<meta name="description" content="Mia Studio prepares furnished apartments in Egypt for short stays, for visitors and foreign residents. Tell us your dates and we will reply by email.">
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mia Studio — furnished apartments in Egypt, introduced to guests</title>
+<meta name="description" content="Mia Studio introduces guests coming to Egypt to owners of furnished apartments in Cairo, Giza, Alexandria and the coast. We are not a rental agency and no money passes through us.">
 <link rel="canonical" href="https://adawat-tools.github.io/mia-stay/">
+
+<meta property="og:title" content="Mia Studio — furnished apartments in Egypt, introduced to guests">
+<meta property="og:description" content="Mia Studio introduces guests coming to Egypt to owners of furnished apartments in Cairo, Giza, Alexandria and the coast. We are not a rental agency and no money passes through us.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mia Studio — Furnished apartments for short stays in Egypt">
-<meta property="og:description" content="Furnished apartments in Egypt prepared for short stays. Tell us your dates and we will reply by email.">
-<meta property="og:url" content="https://adawat-tools.github.io/mia-stay/">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Mia Studio","url":"https://adawat-tools.github.io/mia-stay/","email":"miastudio.eg@gmail.com","description":"Furnished apartments in Egypt prepared for short stays.","areaServed":"EG"}</script>
-<style>
-:root{--bg:#f6f7f9;--panel:#fff;--ink:#15181d;--muted:#5b6472;--line:#dfe3e9;--accent:#1f5fd0;--radius:14px}
-*{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-.wrap{max-width:720px;margin-inline:auto;padding:28px 20px 40px}
-header{padding-block:26px 10px}
-h1{font-size:30px;line-height:1.25;margin:0 0 10px;letter-spacing:-.2px}
-.lede{font-size:18px;color:var(--muted);margin:0 0 22px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-block:16px}
-h2{font-size:19px;margin:0 0 12px}
-label{display:block;font-size:14px;font-weight:600;margin-block:12px 6px}
-input,textarea{width:100%;font:inherit;color:inherit;background:#fbfcfd;border:1px solid var(--line);border-radius:10px;padding:11px 13px}
-textarea{min-height:120px;resize:vertical}
-input:focus,textarea:focus{outline:2px solid #c9dcff;border-color:var(--accent);background:#fff}
-button{margin-block-start:16px;width:100%;background:var(--accent);color:#fff;border:0;border-radius:11px;padding:14px;font:inherit;font-weight:700;cursor:pointer}
-button:hover{background:#184ea8}
-.hint{font-size:14px;color:var(--muted);margin:12px 0 0}
-.mail{margin:14px 0 0;font-size:15px}
-.mail a{color:var(--accent);font-weight:600}
-footer{color:var(--muted);font-size:14px;text-align:center;padding-block:26px 10px}
-a{color:var(--accent)}
-@media(max-width:520px){h1{font-size:25px}.lede{font-size:17px}.wrap{padding:18px 16px 32px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <h1>Furnished apartments for short stays in Egypt</h1>
-    <p class="lede">Mia Studio prepares apartments in Egypt for short stays — set up, furnished and ready for visitors and foreign residents.</p>
-  </header>
+<link rel="stylesheet" href="assets/styles.css">
+</head><body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Mia <span>Studio</span></a>
+  <nav><a href="index.html">Home</a><a href="homes.html">Homes</a><a href="host.html">For owners</a><a href="how-it-works.html">How it works</a></nav>
+</div></header>
 
-  <main>
-    <section class="card">
-      <h2>Tell us what you need</h2>
-      <form id="enquiry" novalidate>
-        <label for="name">Your name</label>
-        <input id="name" name="name" type="text" autocomplete="name" required>
+<section class="hero"><div class="wrap">
+  <h1>Furnished apartments in Egypt, for stays of a few nights to a few months.</h1>
+  <p class="lede">Mia Studio introduces guests coming to Egypt to the people who own furnished apartments. Tell us the stay you have in mind and we put your enquiry in front of an owner.</p>
+  <p class="lede" style="font-size:16px">We are not a rental agency. We do not manage anyone's property, we do not sign anything in an owner's name, and no money passes through us.</p>
+  <a class="pill" href="#enquiry">Send an enquiry</a><a class="pill" href="host.html">I own an apartment</a>
+</div></section>
+<section class="band"><div class="wrap two">
+  <div id="enquiry">
+    <h2>Tell us what you are looking for</h2>
+    <p class="muted" style="margin-bottom:6px">City, dates, how many of you, and anything that matters. We pass it to owners who may have something suitable.</p>
+    
+<form action="mailto:miastudio.eg@gmail.com" method="post" enctype="text/plain">
+  <input type="hidden" name="subject" value="Stay enquiry — Mia Studio">
+  <label for="email">Your email</label>
+  <input id="email" name="email" type="email" placeholder="you@example.com" required>
+  <label for="city">City and area</label>
+  <input id="city" name="city" type="text" placeholder="Cairo, Maadi">
+  <label for="dates">Dates</label>
+  <input id="dates" name="dates" type="text" placeholder="12 – 19 January">
+  <label for="guests">Guests</label>
+  <select id="guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select>
+  <label for="notes">Anything else</label>
+  <textarea id="notes" name="message" rows="3" placeholder="A desk to work from, parking, a late arrival…"></textarea>
+  <button class="btn" type="submit">Send the enquiry</button>
+</form>
+<p class="muted" style="font-size:13px;margin-top:12px">Or email <a href="mailto:miastudio.eg@gmail.com">miastudio.eg@gmail.com</a>. An enquiry is not a booking and does not commit you or the owner to anything.</p>
 
-        <label for="email">Your email</label>
-        <input id="email" name="email" type="email" autocomplete="email" required>
+  </div>
+  <div>
+    <h2>What happens with your enquiry</h2>
+    <ul class="clean">
+      <li><b>We pass it to an owner.</b> That is our job. We do not hold availability ourselves.</li>
+      <li><b>The owner replies with the facts.</b> Whether the dates are free, the price, and the cancellation terms — each answered separately.</li>
+      <li><b>You deal with the owner directly.</b> The agreement is between you and them, and you pay them, not us.</li>
+      <li><b>Nothing is booked by sending an enquiry.</b> It is a request for information, not a reservation.</li>
+    </ul>
+    <p style="margin-top:18px"><a href="how-it-works.html">How it works in detail →</a></p>
+  </div>
+</div></section>
 
-        <label for="dates">Dates and how long you need the place</label>
-        <input id="dates" name="dates" type="text" placeholder="e.g. 3 weeks from mid-February">
-
-        <label for="message">Anything else we should know</label>
-        <textarea id="message" name="message" placeholder="Number of people, area you prefer, budget per month"></textarea>
-
-        <button type="submit">Send enquiry</button>
-      </form>
-      <p class="hint">The form opens your own email app with the details filled in, so nothing is sent anywhere until you press send there.</p>
-      <p class="mail">Or write to us directly: <a href="mailto:miastudio.eg@gmail.com">miastudio.eg@gmail.com</a></p>
-    </section>
-  </main>
-
-  <footer>Mia Studio — Cairo, Egypt</footer>
-</div>
-
-<script>
-(function(){
-  var form=document.getElementById('enquiry');
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var n=document.getElementById('name').value.trim();
-    var em=document.getElementById('email').value.trim();
-    var d=document.getElementById('dates').value.trim();
-    var m=document.getElementById('message').value.trim();
-    if(!n||!em){ alert('Please add your name and email so we can reply.'); return; }
-    var subject='Short stay enquiry'+(d?' — '+d:'');
-    var body='Name: '+n+'\nEmail: '+em+'\nDates: '+d+'\n\n'+m;
-    window.location.href='mailto:miastudio.eg@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
-  });
-})();
-</script>
-</body>
-</html>
+<footer><div class="wrap">
+  <div>Mia Studio — furnished stays in Egypt.<br>We introduce guests to owners. We are not a rental agency and no money passes through us.</div>
+  <div><a href="mailto:miastudio.eg@gmail.com">miastudio.eg@gmail.com</a><br><a href="how-it-works.html">How it works</a> · <a href="host.html">For owners</a></div>
+</div></footer>
+</body></html>
